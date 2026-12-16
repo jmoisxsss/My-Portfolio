@@ -1,0 +1,661 @@
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #E8EAF6;
+    color: #303F70;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Header */
+header {
+    width: 100%;
+    padding: 20px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #E8EAF6;
+    border-bottom: 1px solid #C5CAE9;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #7986CB;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 16px;
+    font-weight: bold;
+    color: #303F70;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #7986CB;
+    text-decoration: underline;
+}
+
+/* Home */
+.home {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 60px 9%;
+}
+
+.home-img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.home-img img {
+    width: 350px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.home-content {
+    flex: 1.5;
+    min-width: 0;
+}
+
+.home-content h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    color: #303F70;
+}
+
+.home-content h1 span,
+.home-content h3 span,
+.intro h1 span {
+    color: #7986CB;
+}
+
+.home-content h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #303F70;
+    margin-bottom: 20px;
+}
+
+/* Social Icons */
+.icon {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.icon a {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #7986CB;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #7986CB;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+    flex-shrink: 0;
+}
+
+.icon a:hover {
+    background-color: #7986CB;
+    color: white;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    padding: 11px 30px;
+    border: 2px solid #7986CB;
+    border-radius: 30px;
+    color: #7986CB;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #7986CB;
+    color: white;
+}
+
+/* About Intro */
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 35px 10%;
+    background-color: #E8EAF6;
+}
+
+.intro div {
+    flex: 1;
+    min-width: 0;
+}
+
+.intro h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+    color: #303F70;
+}
+
+.intro h3 {
+    font-size: 23px;
+    color: #7986CB;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    color: #303F70;
+    line-height: 1.7;
+}
+
+.intro img {
+    width: 190px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #C5CAE9;
+    flex-shrink: 0;
+}
+
+/* About Content */
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 10px auto 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+main section {
+    background-color: #E8EAF6;
+    padding: 22px 28px;
+    border: 1px solid #C5CAE9;
+    border-left: 5px solid #7986CB;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(48, 63, 112, 0.06);
+    transition: 0.3s;
+}
+
+main section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(48, 63, 112, 0.12);
+}
+
+main section h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+    color: #7986CB;
+}
+
+main section p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #303F70;
+    margin-bottom: 3px;
+}
+
+/* Education */
+main section:first-child p {
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+}
+
+main section:first-child p b {
+    color: #7986CB;
+}
+
+/* Page Banner */
+.page-banner {
+    text-align: center;
+    padding: 35px 20px;
+    background-color: #C5CAE9;
+}
+
+.page-banner h1 {
+    font-size: 30px;
+    color: #303F70;
+}
+
+/* TAU Hymn */
+.hymn {
+    flex: 1;
+    width: 75%;
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #C5CAE9;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.hymn p {
+    font-size: 17px;
+    font-style: italic;
+    line-height: 2;
+    margin-bottom: 25px;
+    color: #303F70;
+}
+
+.hymn strong {
+    font-weight: bold;
+    text-decoration: underline;
+    color: #303F70;
+}
+
+.hymn h3 {
+    margin-bottom: 15px;
+    color: #7986CB;
+}
+
+/* Class Schedule */
+.schedule {
+    flex: 1;
+    width: 85%;
+    max-width: 1200px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.schedule h2 {
+    color: #7986CB;
+    margin-bottom: 25px;
+    font-size: 23px;
+}
+
+.schedule table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #E8EAF6;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.schedule th {
+    background-color: #7986CB;
+    color: white;
+    padding: 16px 12px;
+}
+
+.schedule td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #C5CAE9;
+    color: #303F70;
+}
+
+.schedule tr:nth-child(even) {
+    background-color: #C5CAE9;
+}
+
+.schedule tr:hover {
+    background-color: #D5D9EF;
+}
+
+.schedule-quote {
+    margin-top: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #7986CB;
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    padding: 20px;
+    background-color: #C5CAE9;
+    border-top: 1px solid #C5CAE9;
+    text-align: center;
+    margin-top: auto;
+}
+
+footer p {
+    color: #303F70;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .home {
+        gap: 25px;
+        padding: 40px 5%;
+    }
+
+    .home-img img {
+        width: 270px;
+        height: 350px;
+    }
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .home-content h3 {
+        font-size: 25px;
+    }
+
+    .intro {
+        padding: 35px 7%;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    .schedule {
+        width: 92%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 18px 10px;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    nav {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: nowrap;
+        gap: 6px;
+    }
+
+    nav a {
+        flex: 1;
+        min-width: 0;
+        font-size: 11px;
+        padding: 9px 2px;
+        background-color: #C5CAE9;
+        border-radius: 8px;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    nav a:last-child {
+        font-size: 10px;
+    }
+
+    nav a:hover,
+    nav a.active {
+        background-color: #7986CB;
+        color: white;
+        text-decoration: none;
+    }
+
+    /* Home */
+    .home {
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        padding: 35px 22px;
+        text-align: center;
+    }
+
+    .home-img {
+        width: 100%;
+    }
+
+    .home-img img {
+        width: 210px;
+        height: 260px;
+        border-radius: 50%;
+        border: 5px solid #C5CAE9;
+    }
+
+    .home-content {
+        width: 100%;
+    }
+
+    .home-content h1 {
+        font-size: 28px;
+    }
+
+    .home-content h3 {
+        font-size: 21px;
+    }
+
+    .home-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .icon {
+        justify-content: center;
+    }
+
+    /* About */
+    .intro {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 15px;
+        padding: 30px 22px;
+    }
+
+    .intro img {
+        width: 160px;
+        height: 190px;
+    }
+
+    .intro h1 {
+        font-size: 29px;
+    }
+
+    .intro h3 {
+        font-size: 19px;
+    }
+
+    .intro p {
+        font-size: 14px;
+    }
+
+    main {
+        width: 90%;
+        margin: 10px auto 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    main section {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    main section h2 {
+        font-size: 19px;
+    }
+
+    main section p {
+        font-size: 14px;
+    }
+
+    main section:first-child p {
+        display: block;
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    /* Banner */
+    .page-banner {
+        padding: 25px 15px;
+    }
+
+    .page-banner h1 {
+        font-size: 22px;
+        line-height: 1.4;
+    }
+
+    /* Hymn */
+    .hymn {
+        width: 90%;
+        margin: 25px auto;
+        padding: 25px 15px;
+        border-radius: 12px;
+    }
+
+    .hymn p {
+        font-size: 14px;
+        line-height: 2;
+        margin-bottom: 25px;
+    }
+
+    .hymn h3 {
+        font-size: 17px;
+        margin-bottom: 12px;
+    }
+
+    /* Schedule */
+    .schedule {
+        width: 92%;
+        margin: 25px auto;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .schedule h2 {
+        font-size: 19px;
+        line-height: 1.5;
+    }
+
+    .schedule table {
+        min-width: 650px;
+    }
+
+    .schedule th,
+    .schedule td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .schedule-quote {
+        font-size: 16px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 15px 12px;
+    }
+
+    footer p {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+}
+
+/* Extra Small Phones */
+@media (max-width: 380px) {
+    nav {
+        gap: 4px;
+    }
+
+    nav a {
+        font-size: 10px;
+        padding: 8px 1px;
+    }
+
+    nav a:last-child {
+        font-size: 9px;
+    }
+
+    .home-img img {
+        width: 180px;
+        height: 220px;
+    }
+
+    .home-content h1 {
+        font-size: 25px;
+    }
+
+    .home-content h3 {
+        font-size: 19px;
+    }
+
+    .intro img {
+        width: 140px;
+        height: 170px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    main section {
+        padding: 16px;
+    }
+
+    .hymn {
+        width: 92%;
+        padding: 20px 10px;
+    }
+
+    .hymn p {
+        font-size: 13px;
+    }
+}
